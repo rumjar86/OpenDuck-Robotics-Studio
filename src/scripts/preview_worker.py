@@ -55,7 +55,7 @@ while True:
             qvel = data.qvel[6:20] * 0.05
 
             if expected_dim == 85:
-                grav = data.site_xmat[0].T @ np.array([0, 0, -1])
+                grav = data.site_xmat[0].reshape(3, 3).T @ np.array([0, 0, -1])
                 obs = np.concatenate([gyro, acc, grav, np.zeros(3), qpos, qvel, last_act, last_last_act, last_last_last_act, np.zeros(2)]).astype(np.float32)
             else:
                 cmd = np.array([0.12, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], dtype=np.float32)
