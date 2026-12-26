@@ -1,0 +1,12 @@
+{
+  "robot": "open_duck_mini_v2",
+  "behavior": "walking_flat",
+  "enable_pushes": true,
+  "push_strength": 1.0,
+  "enable_friction_rand": true,
+  "accessory_payload_kg": 0.2,
+  "enable_sensor_noise": true,
+  "auto_reset_viewer": true,
+  "enable_backlash": true,
+  "enable_mini_preview": false
+}
